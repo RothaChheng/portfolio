@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CHHENG ROTHA| Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="top">
+    <nav class="nav">
+      <a class="logo" href="#top">CR</a>
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu">☰</button>
+
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><button class="btn btn--small" id="downloadCV">Download CV</button></li>
+      </ul>
+    </nav>
+
+    <section class="hero">
+      <div class="hero__text">
+        <p class="tag">👋 Hello, I’m</p>
+        <div class="profile-wrapper">
+            <img src="assets/Rotha_Chheng.jpg" alt="Profile Picture" class="profile-img" />
+        </div>
+        <h1>CHHENG ROTHA</h1>
+        <p class="subtitle">
+          Networking • Cloud Engineer Intern • Based in Cambodia
+        </p>
+
+        <div class="hero__cta">
+          <a class="btn" href="#projects">View Projects</a>
+          <a class="btn btn--ghost" href="#contact">Contact Me</a>
+        </div>
+
+        <div class="hero__links">
+          <a href="https://github.com/RothaChheng" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/chheng-rotha/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href >Email: rothachheng2004@gmail.com</a>
+        </div>
+      </div>
+
+      <div class="hero__card">
+        <div class="avatar" aria-hidden="true">🙂</div>
+        <div class="card">
+          <p class="card__title">Quick Info</p>
+          <ul class="card__list">
+            <li><span>Role:</span> Cloud Engineer Intern</li>
+            <li><span>Focus:</span> Private Cloud, Networking, Cybersecurity</li>
+            <li><span>Open to:</span> Internship / Junior</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <!-- Main -->
+  <main class="container">
+    <!-- About -->
+    <section class="section" id="about">
+      <h2>About</h2>
+      <p class="lead">
+        I’m a Cloud Engineer Intern who is passionate about networking, private cloud infrastructure, and cybersecurity.
+        I’m currently learning about load balancing and private cloud architecture.
+      </p>
+
+      <div class="grid-2">
+        <div class="panel">
+          <h3>What I do</h3>
+          <ul class="bullets">
+            <li>Build and maintain private cloud environments</li>
+            <li>Deploy services on Linux servers</li>
+            <li>Work with cloud tools and automation</li>
+            <li>Implement and manage network security policies</li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <h3>Highlights</h3>
+          <ul class="bullets">
+            <li>Deployed and managed private cloud infrastructure</li>
+            <li>Worked with Nextcloud + MinIO storage + ZeroTier</li>
+            <li>Configured on small networks with routing and firewall rules</li>
+            <li>Created Load Balancing Lab with WRR/WLC and health checks</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <h2>Skills</h2>
+      <div class="chips">
+        <span class="chip">NextCloud</span>
+        <span class="chip">MinIO</span>
+        <span class="chip">ZeroTier</span>
+        <span class="chip">Linux</span>
+        <span class="chip">Ubuntu</span>
+        <span class="chip">Nginx</span>
+        <span class="chip">Apache2</span>
+        <span class="chip">OpenStack</span>
+        <span class="chip">SQLInjection</span>
+        <span class="chip">Networking</span>
+        <span class="chip">Cybersecurity</span>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="section__head">
+        <h2>Projects</h2>
+        <p class="muted">A few things I built recently.</p>
+      </div>
+
+      <div class="cards">
+        <article class="project">
+          <h3>Private Cloud Storage Sync</h3>
+          <p>
+            Integrated Nextcloud with MinIO, replicated storage across cloud environments,
+            and validated data availability.
+          </p>
+          <div class="meta">
+            <span>Nextcloud</span><span>MinIO</span><span>Linux</span>
+          </div>
+          <div class="actions">
+            <a class="btn btn--small" href="#" target="_blank" rel="noreferrer">Demo</a>
+            <a class="btn btn--small btn--ghost" href="#" target="_blank" rel="noreferrer">Code</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <h3>Load Balancing Lab</h3>
+          <p>
+            Deployed the same web service to on instances and balanced traffic using
+            WRR/WLC with health checks.
+          </p>
+          <div class="meta">
+            <span>Load Balancer</span><span>Nginx</span><span>Cloud</span>
+          </div>
+          <div class="actions">
+            <a class="btn btn--small" href="#" target="_blank" rel="noreferrer">Details</a>
+            <a class="btn btn--small btn--ghost" href="#" target="_blank" rel="noreferrer">Notes</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <h3>AI Text Classification Mini-Project</h3>
+          <p>
+            Built a sentiment classifier using Naive Bayes and Logistic Regression,
+            compared results, and reported performance.
+          </p>
+          <div class="meta">
+            <span>Python</span><span>NLP</span><span>ML</span>
+          </div>
+          <div class="actions">
+            <a class="btn btn--small" href="#" target="_blank" rel="noreferrer">Report</a>
+            <a class="btn btn--small btn--ghost" href="#" target="_blank" rel="noreferrer">Code</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <h2>Contact</h2>
+      <p class="lead">Want to collaborate or have an opportunity? Send me a message.</p>
+
+      <div class="contact">
+        <a class="btn" href="mailto:you@example.com">rothachheng2004@example.com</a>
+        <a class="btn btn--ghost" href="https://github.com/RothaChheng" target="_blank" rel="noreferrer">GitHub</a>
+        <a class="btn btn--ghost" href="https://www.linkedin.com/in/chheng-rotha/" target="_blank" rel="noreferrer">LinkedIn</a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Chheng Rotha. Built with HTML/CSS/JS.</p>
+      <a href="#top" class="backtop">Back to top ↑</a>
+    </footer>
+  </main>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
